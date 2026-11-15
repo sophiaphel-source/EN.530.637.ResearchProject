@@ -1,6 +1,6 @@
 # EN.530.637.ResearchProject
 
-HOW TO USE
+# HOW TO USE
 1. Download .grib file from ERA5 as follows:
 - Monthly averages for every month, years 2021-2025, at pressure levels specified in main.m
 - Variables: temperature, specific humidity, ozone, U, V, and W velocities, as well as geopotential.
@@ -8,19 +8,19 @@ HOW TO USE
 3. In MATLAB, run main.m.
 4. Results appear in Hypersonic_Results/.
 
-SCRIPTS
+# SCRIPTS
 main.m - orchestrator
 ImportData.m - imports data, calling Python function to convert .grib file to one usable in MATLAB.
 extract_grib.py - Python script for extracting file data, using ecCodes
 
-FUNCTIONS
+# FUNCTIONS
 Build_Monthly_Climatology.m - HDF5 to zonal monthly data, with missing-data checks
 Analyze_Seasonal_Atmosphere.m - seasonal T/q/O3 plots, anomalies, T-q correlation
 Analyze_Transport.m - seasonal u/v/omega and horizontal wind vector magnitude
 Analyze_Emission_Environments.m - scenario comparison CSV (not an emissions model)
 
-REFERENCES
-Butchart (2014) doi:10.1002/2013RG000448
+# REFERENCES
+Butchart (2014) doi:10.1002/2013RG000448 \n
 Ingenito (2018) doi:10.1016/j.ijhydene.2018.09.208
 Kinnison et al. (2020) doi:10.1029/2020EF001626
 McPeters et al. (2007) doi:10.1029/2005JD006823

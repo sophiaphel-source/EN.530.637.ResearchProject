@@ -7,7 +7,7 @@
 % ===== FILE LOCATIONS ===== %
 
 gribFile = 'ERA5_Data\data.grib';
-outputFile = 'Processed_Data\extracted_data.h5';
+outputFile = 'ERA5_Data\extracted_data.h5';
 scriptFile = fullfile(pwd, 'extract_grib.py');
 configFile = fullfile(pwd, 'grib_config.json');
 

@@ -1,0 +1,1 @@
+{"grib_file":"ERA5_Data\\data.grib","output_file":"Processed_Data\\extracted_data.h5","years":[2021,2022,2023,2024,2025],"months":[1,2,3,4,5,6,7,8,9,10,11,12],"pressures":[2,3,5,7,10,20,30]}

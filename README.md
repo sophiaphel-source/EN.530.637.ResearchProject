@@ -2,9 +2,10 @@
 
 **HOW TO USE**
 1. Download .grib file from ERA5 as follows:
-- Monthly averages for every month, years 2021-2025, at pressure levels specified in main.m
+- Navigate to: https://cds.climate.copernicus.eu/datasets/reanalysis-era5-pressure-levels-monthly-means?tab=download
+- Monthly averages for every month, years 2021-2025, at pressure levels of 2, 3, 5, 7, 10, 20, and 30 hPa.
 - Variables: temperature, specific humidity, ozone, U, V, and W velocities, as well as geopotential.
-2. Ensure the data file is in folder ERA5_Data.
+2. Ensure the data file, labeled "data.grib", is in folder ERA5_Data.
 3. In MATLAB, run main.m.
 4. Results appear in Results/.
 
